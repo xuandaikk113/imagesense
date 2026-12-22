@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Privacy Policy | ImageSense</title>
+  <style>
+    :root {
+      --bg: #100f18;
+      --ink: #f7f2ff;
+      --muted: #cfc3e7;
+      --card: rgba(32, 28, 44, 0.76);
+      --line: rgba(214, 194, 255, 0.18);
+      --accent: #b990ff;
+      --accent-2: #76d8ff;
+      --ok: #9ff0c8;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 8%, rgba(185, 144, 255, 0.28), transparent 34rem),
+        radial-gradient(circle at 88% 18%, rgba(118, 216, 255, 0.20), transparent 30rem),
+        linear-gradient(145deg, #100f18 0%, #191525 52%, #0f1720 100%);
+      line-height: 1.65;
+    }
+
+    main {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0;
+    }
+
+    .hero {
+      padding: 34px;
+      border: 1px solid var(--line);
+      border-radius: 30px;
+      background: linear-gradient(135deg, rgba(185, 144, 255, 0.18), rgba(32, 28, 44, 0.82));
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.32);
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent-2);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 780px;
+      font-size: clamp(2.4rem, 7vw, 5rem);
+      line-height: 0.98;
+      letter-spacing: -0.06em;
+    }
+
+    .lede {
+      max-width: 700px;
+      margin: 22px 0 0;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    .updated {
+      display: inline-flex;
+      margin-top: 24px;
+      padding: 8px 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--ok);
+      background: rgba(159, 240, 200, 0.08);
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 18px 0 28px;
+    }
+
+    .pill {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    section {
+      margin-top: 18px;
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      background: var(--card);
+      backdrop-filter: blur(18px);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: clamp(1.45rem, 4vw, 2.1rem);
+      letter-spacing: -0.035em;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      color: var(--accent);
+      font-size: 1.05rem;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 1.2rem;
+      color: var(--muted);
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    a {
+      color: var(--accent-2);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+
+    footer {
+      padding: 26px 4px 0;
+      color: rgba(247, 242, 255, 0.58);
+      text-align: center;
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 720px) {
+      main {
+        width: min(100% - 24px, 920px);
+        padding: 24px 0;
+      }
+
+      .hero,
+      section {
+        padding: 22px;
+        border-radius: 24px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p class="eyebrow">ImageSense Privacy</p>
+      <h1>Your photos stay on your device.</h1>
+      <p class="lede">
+        ImageSense is built for private, on-device photo search. This policy explains what the app accesses,
+        what stays local, and where third-party services may process limited data.
+      </p>
+      <span class="updated">Last updated: December 22, 2026</span>
+    </header>
+
+    <div class="grid" aria-label="Privacy highlights">
+      <div class="pill">On-device photo processing</div>
+      <div class="pill">No image uploads to our servers</div>
+      <div class="pill">Local preferences and search data</div>
+    </div>
+
+    <section>
+      <h2>Overview</h2>
+      <p>
+        Image Sense ("we", "our", or "the app") is developed by DaiX Labs. This Privacy Policy explains
+        how we handle information when you use our mobile application.
+      </p>
+    </section>
+
+    <section>
+      <h2>Information We Collect</h2>
+      <h3>Information Processed Locally</h3>
+      <p>
+        The app accesses your device's photo library to enable semantic search. All photo processing happens
+        entirely on your device using on-device machine learning. Photos are never uploaded to any server.
+      </p>
+
+      <h3>Information Collected by Third Parties</h3>
+      <p>
+        We use Google AdMob to display advertisements. AdMob may collect advertising ID, device information,
+        and IP address for approximate geolocation. For more information, see
+        <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.
+      </p>
+      <p>
+        For in-app purchases, Google Play handles all payment processing. We do not collect or store payment
+        information.
+      </p>
+    </section>
+
+    <section>
+      <h2>Data Storage</h2>
+      <ul>
+        <li>Search quota is stored locally on your device.</li>
+        <li>App preferences are stored locally on your device.</li>
+        <li>Photo embeddings are stored locally on your device in the app's private storage.</li>
+      </ul>
+      <p>No personal data is transmitted to our servers.</p>
+    </section>
+
+    <section>
+      <h2>Data Sharing</h2>
+      <p>
+        We do not sell, trade, or share your personal information with third parties, except as required by law
+        or as described in this policy for AdMob advertising.
+      </p>
+    </section>
+
+    <section>
+      <h2>Children's Privacy</h2>
+      <p>
+        This app is not intended for children under 13. We do not knowingly collect personal information from
+        children under 13.
+      </p>
+    </section>
+
+    <section>
+      <h2>Your Rights</h2>
+      <ul>
+        <li>Revoke photo access permissions at any time through device settings.</li>
+        <li>Reset your advertising ID through device settings.</li>
+        <li>Uninstall the app to remove all locally stored data.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. We will notify you of changes by posting the new
+        Privacy Policy in the app.
+      </p>
+    </section>
+
+    <section>
+      <h2>Contact Us</h2>
+      <p>
+        If you have questions about this Privacy Policy, contact DaiX Labs at
+        <a href="mailto:nguyenvoxuandaikk113@gmail.com">nguyenvoxuandaikk113@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      This privacy policy is effective as of December 22, 2026.
+    </footer>
+  </main>
+</body>
+</html>
