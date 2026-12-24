@@ -39,6 +39,38 @@
       padding: 48px 0;
     }
 
+    #vi:not(:target),
+    #vi:target ~ #en {
+      display: none;
+    }
+
+    #vi h1 {
+      line-height: 1.15;
+      letter-spacing: -0.04em;
+    }
+
+    .lang {
+      display: flex;
+      justify-content: flex-end;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .lang a {
+      padding: 6px 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .lang a[aria-current] {
+      color: var(--bg);
+      background: var(--accent);
+    }
+
     .hero {
       padding: 34px;
       border: 1px solid var(--line);
@@ -167,7 +199,121 @@
   </style>
 </head>
 <body>
-  <main>
+  <!-- Vietnamese comes first so "#vi:target ~ #en" can hide the default English version. -->
+  <main id="vi" lang="vi">
+    <nav class="lang" aria-label="Ngôn ngữ">
+      <a href="#vi" lang="vi" aria-label="Tiếng Việt" aria-current="true">VI</a>
+      <a href="#en" lang="en" aria-label="English">EN</a>
+    </nav>
+
+    <header class="hero">
+      <p class="eyebrow">Quyền riêng tư tại ImageSense</p>
+      <h1>Ảnh của bạn luôn ở trên thiết bị của bạn.</h1>
+      <p class="lede">
+        ImageSense được xây dựng để tìm kiếm ảnh riêng tư ngay trên thiết bị. Chính sách này giải thích ứng dụng
+        truy cập những gì, dữ liệu nào được giữ trên thiết bị và trường hợp nào dịch vụ bên thứ ba có thể xử lý
+        một lượng dữ liệu hạn chế.
+      </p>
+      <span class="updated">Cập nhật lần cuối: 22 tháng 12, 2026</span>
+    </header>
+
+    <div class="grid" aria-label="Điểm chính về quyền riêng tư">
+      <div class="pill">Xử lý ảnh ngay trên thiết bị</div>
+      <div class="pill">Không tải ảnh lên máy chủ của chúng tôi</div>
+      <div class="pill">Tùy chọn và dữ liệu tìm kiếm lưu trên thiết bị</div>
+    </div>
+
+    <section>
+      <h2>Tổng quan</h2>
+      <p>
+        Image Sense ("chúng tôi" hoặc "ứng dụng") được phát triển bởi DaiX Labs. Chính sách quyền riêng tư này
+        giải thích cách chúng tôi xử lý thông tin khi bạn sử dụng ứng dụng di động của chúng tôi.
+      </p>
+    </section>
+
+    <section>
+      <h2>Thông tin chúng tôi thu thập</h2>
+      <h3>Thông tin được xử lý trên thiết bị</h3>
+      <p>
+        Ứng dụng truy cập thư viện ảnh trên thiết bị của bạn để hỗ trợ tìm kiếm theo ngữ nghĩa. Toàn bộ quá trình
+        xử lý ảnh diễn ra hoàn toàn trên thiết bị bằng công nghệ học máy trên thiết bị. Ảnh không bao giờ được
+        tải lên bất kỳ máy chủ nào.
+      </p>
+
+      <h3>Thông tin do bên thứ ba thu thập</h3>
+      <p>
+        Chúng tôi sử dụng Google AdMob để hiển thị quảng cáo. AdMob có thể thu thập ID quảng cáo, thông tin thiết bị
+        và địa chỉ IP để xác định vị trí địa lý gần đúng. Để biết thêm thông tin, hãy xem
+        <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.
+      </p>
+      <p>
+        Đối với giao dịch mua trong ứng dụng, Google Play đảm nhận toàn bộ việc xử lý thanh toán. Chúng tôi không
+        thu thập hoặc lưu trữ thông tin thanh toán.
+      </p>
+    </section>
+
+    <section>
+      <h2>Lưu trữ dữ liệu</h2>
+      <ul>
+        <li>Hạn mức tìm kiếm được lưu cục bộ trên thiết bị của bạn.</li>
+        <li>Tùy chọn ứng dụng được lưu cục bộ trên thiết bị của bạn.</li>
+        <li>Dữ liệu vector đặc trưng của ảnh (embedding) được lưu cục bộ trên thiết bị, trong bộ nhớ riêng của ứng dụng.</li>
+      </ul>
+      <p>Không có dữ liệu cá nhân nào được truyền đến máy chủ của chúng tôi.</p>
+    </section>
+
+    <section>
+      <h2>Chia sẻ dữ liệu</h2>
+      <p>
+        Chúng tôi không bán, trao đổi hoặc chia sẻ thông tin cá nhân của bạn với bên thứ ba, trừ khi pháp luật yêu cầu
+        hoặc như được mô tả trong chính sách này đối với quảng cáo AdMob.
+      </p>
+    </section>
+
+    <section>
+      <h2>Quyền riêng tư của trẻ em</h2>
+      <p>
+        Ứng dụng này không dành cho trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập thông tin cá nhân từ
+        trẻ em dưới 13 tuổi.
+      </p>
+    </section>
+
+    <section>
+      <h2>Quyền của bạn</h2>
+      <ul>
+        <li>Thu hồi quyền truy cập ảnh bất cứ lúc nào trong phần cài đặt của thiết bị.</li>
+        <li>Đặt lại ID quảng cáo trong phần cài đặt của thiết bị.</li>
+        <li>Gỡ cài đặt ứng dụng để xóa toàn bộ dữ liệu được lưu cục bộ.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Thay đổi đối với chính sách này</h2>
+      <p>
+        Chúng tôi có thể cập nhật Chính sách quyền riêng tư này theo thời gian. Chúng tôi sẽ thông báo cho bạn về các
+        thay đổi bằng cách đăng Chính sách quyền riêng tư mới trong ứng dụng.
+      </p>
+    </section>
+
+    <section>
+      <h2>Liên hệ</h2>
+      <p>
+        Nếu bạn có câu hỏi về Chính sách quyền riêng tư này, hãy liên hệ DaiX Labs qua
+        <a href="mailto:nguyenvoxuandaikk113@gmail.com">nguyenvoxuandaikk113@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      Chính sách quyền riêng tư này có hiệu lực từ ngày 22 tháng 12, 2026.
+    </footer>
+  </main>
+
+  <main id="en" lang="en">
+    <nav class="lang" aria-label="Language">
+      <a href="#vi" lang="vi" aria-label="Tiếng Việt">VI</a>
+      <a href="#en" lang="en" aria-label="English" aria-current="true">EN</a>
+    </nav>
+
     <header class="hero">
       <p class="eyebrow">ImageSense Privacy</p>
       <h1>Your photos stay on your device.</h1>
